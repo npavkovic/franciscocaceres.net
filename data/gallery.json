@@ -3,338 +3,114 @@
     "entry": [
       {
         "title": {
-          "$t": "1"
+          "$t": "ali 2"
         },
         "content": {
-          "src": "images/gallery/1.jpg"
+          "src": "images/gallery/final-ali-art-2.jpg"
         }
       },
       {
         "title": {
-          "$t": "2"
+          "$t": "hitler"
         },
         "content": {
-          "src": "images/gallery/2.jpg"
+          "src": "images/gallery/final-hitler-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "3"
+          "$t": "bamboo"
         },
         "content": {
-          "src": "images/gallery/3.jpg"
+          "src": "images/gallery/final-bamboo-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "4"
+          "$t": "pope"
         },
         "content": {
-          "src": "images/gallery/4.jpg"
+          "src": "images/gallery/final-pope-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "5"
+          "$t": "conflict"
         },
         "content": {
-          "src": "images/gallery/5.jpg"
+          "src": "images/gallery/final-conflict-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "6"
+          "$t": "deney terrio 2"
         },
         "content": {
-          "src": "images/gallery/6.jpg"
+          "src": "images/gallery/final-deney-terrio-art-2.jpg"
         }
       },
       {
         "title": {
-          "$t": "7"
+          "$t": "egg"
         },
         "content": {
-          "src": "images/gallery/7.jpg"
+          "src": "images/gallery/final-egg-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "8"
+          "$t": "kyoto"
         },
         "content": {
-          "src": "images/gallery/8.jpg"
+          "src": "images/gallery/final-kyoto-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "9"
+          "$t": "love"
         },
         "content": {
-          "src": "images/gallery/9.jpg"
+          "src": "images/gallery/final-love.jpg"
         }
       },
       {
         "title": {
-          "$t": "10"
+          "$t": "mom w shado"
         },
         "content": {
-          "src": "images/gallery/10.jpg"
+          "src": "images/gallery/final-mom-art-w-shado.jpg"
         }
       },
       {
         "title": {
-          "$t": "11"
+          "$t": "beckhams."
         },
         "content": {
-          "src": "images/gallery/11.jpg"
+          "src": "images/gallery/beckhams..jpg"
         }
       },
       {
         "title": {
-          "$t": "12"
+          "$t": "opener hip hop"
         },
         "content": {
-          "src": "images/gallery/12.jpg"
+          "src": "images/gallery/final-opener-hip-hop-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "13"
+          "$t": "sf"
         },
         "content": {
-          "src": "images/gallery/13.jpg"
+          "src": "images/gallery/final-sf-art.jpg"
         }
       },
       {
         "title": {
-          "$t": "14"
+          "$t": "opener 60 yr old"
         },
         "content": {
-          "src": "images/gallery/14.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "15"
-        },
-        "content": {
-          "src": "images/gallery/15.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "16"
-        },
-        "content": {
-          "src": "images/gallery/16.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "17"
-        },
-        "content": {
-          "src": "images/gallery/17.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "18"
-        },
-        "content": {
-          "src": "images/gallery/18.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "19"
-        },
-        "content": {
-          "src": "images/gallery/19.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "20"
-        },
-        "content": {
-          "src": "images/gallery/20.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "21"
-        },
-        "content": {
-          "src": "images/gallery/21.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "22"
-        },
-        "content": {
-          "src": "images/gallery/22.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "23"
-        },
-        "content": {
-          "src": "images/gallery/23.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "24"
-        },
-        "content": {
-          "src": "images/gallery/24.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "25"
-        },
-        "content": {
-          "src": "images/gallery/25.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "26"
-        },
-        "content": {
-          "src": "images/gallery/26.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "27"
-        },
-        "content": {
-          "src": "images/gallery/27.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "28"
-        },
-        "content": {
-          "src": "images/gallery/28.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "29"
-        },
-        "content": {
-          "src": "images/gallery/29.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "30"
-        },
-        "content": {
-          "src": "images/gallery/30.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "31"
-        },
-        "content": {
-          "src": "images/gallery/31.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "32"
-        },
-        "content": {
-          "src": "images/gallery/32.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "33"
-        },
-        "content": {
-          "src": "images/gallery/33.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "34"
-        },
-        "content": {
-          "src": "images/gallery/34.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "35"
-        },
-        "content": {
-          "src": "images/gallery/35.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "36"
-        },
-        "content": {
-          "src": "images/gallery/36.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "37"
-        },
-        "content": {
-          "src": "images/gallery/37.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "38"
-        },
-        "content": {
-          "src": "images/gallery/38.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "39"
-        },
-        "content": {
-          "src": "images/gallery/39.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "40"
-        },
-        "content": {
-          "src": "images/gallery/40.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "java"
-        },
-        "content": {
-          "src": "images/gallery/java.jpg"
-        }
-      },
-      {
-        "title": {
-          "$t": "ceo"
-        },
-        "content": {
-          "src": "images/gallery/ceo.jpg"
+          "src": "images/gallery/final-opener-60-yr-old-art.jpg"
         }
       }
     ]

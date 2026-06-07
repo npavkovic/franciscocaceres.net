@@ -129,5 +129,5 @@ function show(loading, data) {
 $(document).ready(function() {
 	
 		$.ajaxSetup({cache: true});
-		$.getJSON('http://picasaweb.google.com/data/feed/base/user/fcaceres62/albumid/5317823064419236209?alt=json&kind=photo&authkey=Gv1sRgCPLnv5uh9fDNUQ&hl=en_US','callback=?',album);
+		$.getJSON('data/gallery.json', album);
 });
